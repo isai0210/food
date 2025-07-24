@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Food Ordering</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <h1>Foodie's Delight</h1>
+  <p>Order your favorite meals online!</p>
+
+  <div class="top-buttons">
+    <button id="cartButton" onclick="toggleCart()">Cart</button>
+    <button id="orderBtnTop" onclick="placeOrder()">Place Order</button>
+  </div>
+
+  <div id="cartDropdown" class="cart-dropdown hidden">
+    <h3>Your Cart</h3>
+    <ul id="cart"></ul>
+  </div>
+</header>
+  
+  <main>
+    <section id="menu-section">
+      <h2>Our Menu</h2>
+      <div id="menu" class="menu-grid"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Foodie's Delight</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
