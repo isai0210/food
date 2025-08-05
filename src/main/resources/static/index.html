@@ -3,35 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Online Food Ordering</title>
+  <title>Foodie's Delight</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
-  <h1>Foodie's Delight</h1>
-  <p>Order your favorite meals online!</p>
-
-  <div class="top-buttons">
-    <button id="cartButton" onclick="toggleCart()">Cart</button>
-    <button id="orderBtnTop" onclick="placeOrder()">Place Order</button>
-  </div>
-
-  <div id="cartDropdown" class="cart-dropdown hidden">
-    <h3>Your Cart</h3>
-    <ul id="cart"></ul>
-  </div>
-</header>
-  
-  <main>
-    <section id="menu-section">
-      <h2>Our Menu</h2>
-      <div id="menu" class="menu-grid"></div>
+    <h1>🍽️ Foodie's Delight</h1>
+   </header>
+    <div class="tabs">
+      <button class="tab active" data-category="Nearby">Nearby</button>
+      <button class="tab" data-category="Combo">Combo</button>
+      <button class="tab" data-category="Drinks">Drinks</button>
+      <button class="tab" data-category="Chats">Chats</button>
+      <button class="tab" data-category="Top Rated">Top Rated</button>
+      <button class="tab" data-category="All">All</button>
+    </div>
+  <div class="main-container">
+    <section class="menu-section">
+      <div id="menu"></div>
     </section>
-  </main>
-  <footer>
-    <p>&copy; 2025 Foodie's Delight</p>
-  </footer>
-
+    <section class="cart-section">
+      <h2>🛒 My Orders</h2>
+      <div id="cart" class="cart-grid"></div>
+      <div class="cart-summary">
+        <p>Subtotal: $<span id="subtotal">0.00</span></p>
+        <p class="total">Total (incl. 10% tax): $<span id="total">0.00</span></p>
+        <button onclick="placeOrder()">🧾 Checkout</button>
+      </div>
+    </section>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>

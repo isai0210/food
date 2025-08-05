@@ -1,190 +1,161 @@
-/* ========== Base Styling ========== */
 body {
-  font-family: 'Segoe UI', sans-serif;
   margin: 0;
-  padding: 0;
-  background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+header {
+  background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092'); /* Example food banner */
   background-size: cover;
   background-attachment: fixed;
   background-position: center;
-  color: #fff;
-}
-
-/* ========== Header ========== */
-header {
-  background-color: rgba(0, 0, 0, 0.7);
-  padding: 20px;
+  color: white;
+  padding: 5rem 2rem;
   text-align: center;
-  position: relative;
-}
-
-header h1 {
-  font-size: 3em;
-  margin: 0;
-}
-
-header p {
-  margin-top: 5px;
-  font-size: 1.2em;
-}
-
-/* ========== Top-Right Buttons ========== */
-.top-buttons {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  display: flex;
-  gap: 10px;
+  position: sticky;
+  top: 0;
   z-index: 1000;
 }
+.search {
+  padding: 0.7rem;
+  margin-top: 20px;
+  margin-left:100px;
+  width: 60%;
+  max-width: 300px;
+  border-radius: 4px;
+  border: none;
+}
 
-#cartButton, #orderBtnTop {
-  background-color: #ff6347;
-  color: white;
+.tabs {
+  margin-top: 1rem;
+}
+
+.tab {
+  margin: 0 7px;
+  margin-left:10px;
   padding: 10px 16px;
-  border-radius: 8px;
+  background-color: #fff3e0;
   border: none;
-  font-weight: bold;
+  border-radius: 30px;
   cursor: pointer;
-  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
-  transition: background-color 0.3s ease;
 }
 
-#cartButton:hover, #orderBtnTop:hover {
-  background-color: #ff4500;
+.tab.active {
+  background-color: #ffe0b2;
+  font-weight: bold;
 }
 
-/* ========== Cart Dropdown ========== */
-.cart-container {
-  position: absolute;
-  top: 60px; /* Below top buttons */
-  right: 20px;
-  z-index: 999;
+.main-container {
+  display: flex;
+  padding: 1rem;
+  gap: 2rem;
 }
 
-.cart-dropdown {
-  background-color: rgba(0, 0, 0, 0.95);
-  padding: 15px;
-  border-radius: 10px;
-  width: 250px;
-  max-height: 400px;
+.menu-section {
+  flex: 3;
   overflow-y: auto;
-  box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
-  position: absolute;
-  right: 0;
+  max-height: 80vh;
 }
 
-.cart-dropdown h3 {
-  margin-top: 0;
-  font-size: 1.2em;
-  border-bottom: 1px solid #666;
-  padding-bottom: 8px;
-}
-
-.cart-dropdown ul {
-  list-style: none;
-  padding: 0;
-  margin: 10px 0;
-}
-
-.cart-dropdown li {
-  border-bottom: 1px solid #666;
-  padding: 8px 0;
-  font-size: 14px;
-}
-
-.cart-dropdown button {
-  background-color: #4caf50;
-  width: 100%;
-  margin-top: 10px;
-  padding: 10px;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.cart-dropdown button:hover {
-  background-color: #43a047;
-}
-
-.hidden {
-  display: none;
-}
-
-/* ========== Main Section ========== */
-main {
-  padding: 20px;
-  background-color: rgba(0, 0, 0, 0.6);
-}
-
-/* ========== Menu Section ========== */
-#menu-section {
-  margin-bottom: 30px;
+.category-title {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  color: #444;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
 }
 
 .menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
 }
 
-/* ========== Menu Items ========== */
-.item {
-  background-color: rgba(255, 255, 255, 0.1);
-  padding: 15px;
+.menu-card {
+  background: white;
   border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  width: 180px;
+  padding: 1rem;
   text-align: center;
-  transition: transform 0.2s ease-in-out, background-color 0.3s;
-  cursor: pointer;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
 }
 
-.item:hover {
-  background-color: rgba(255, 255, 255, 0.2);
-  transform: translateY(-5px);
-}
-
-.item img {
+.menu-card img {
   width: 100%;
-  max-height: 150px;
+  height: 120px;
   object-fit: cover;
-  border-radius: 10px;
-  margin-bottom: 10px;
+  border-radius: 8px;
 }
 
-.item h3 {
-  margin-bottom: 8px;
-  font-size: 1.4em;
-}
-
-.item p {
-  margin-bottom: 10px;
-  font-size: 1.1em;
-}
-
-/* ========== Button (Shared) ========== */
-button {
-  padding: 10px 20px;
-  background-color: #ff6347;
+.menu-card button {
+  margin-top: 10px;
+  padding: 5px 10px;
   border: none;
+  background-color: #ff7043;
   color: white;
-  font-weight: bold;
   border-radius: 5px;
   cursor: pointer;
 }
 
-button:hover {
-  background-color: #ff4500;
+.menu-card button:hover {
+  background-color: #e64a19;
 }
 
-/* ========== Footer ========== */
-footer {
-  text-align: center;
-  padding: 15px;
-  background-color: rgba(0, 0, 0, 0.7);
-  position: fixed;
-  bottom: 0;
+.cart-section {
+  flex: 1;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  max-height: 80vh;
+  overflow-y: auto;
+  position: sticky;
+  top: 1rem;
+}
+.cart-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.cart-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.cart-summary {
+  margin-top: 1rem;
+}
+
+.cart-summary p {
+  font-size: 1rem;
+  margin: 0.5rem 0;
+}
+
+.cart-summary .total {
+  font-weight: bold;
+}
+
+.cart-summary button {
+  padding: 10px;
   width: 100%;
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-summary button:hover {
+  background-color: #388e3c;
 }
